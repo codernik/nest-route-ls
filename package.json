@@ -32,7 +32,7 @@
     "class-validator"
   ],
   "peerDependencies": {
-    "@nestjs/core": ">=9"
+    "@nestjs/core": ">=11"
   },
   "engines": {
     "node": ">=18.3"
