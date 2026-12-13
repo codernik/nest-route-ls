@@ -1,0 +1,48 @@
+{
+  "name": "nest-route-ls",
+  "version": "0.1.0",
+  "description": "List all NestJS routes with guards, interceptors, pipes, middleware and DTO validation, like Laravel's route:list",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nikhil Ratate",
+  "bin": {
+    "nest-route-ls": "bin/nest-route-ls.js"
+  },
+  "exports": {
+    ".": "./lib/list-routes.js",
+    "./load": "./lib/load.js",
+    "./format": "./lib/format.js"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "nestjs",
+    "nest",
+    "routes",
+    "route-list",
+    "cli",
+    "laravel",
+    "guards",
+    "class-validator"
+  ],
+  "peerDependencies": {
+    "@nestjs/core": ">=9"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codernik/nest-route-ls.git"
+  },
+  "homepage": "https://github.com/codernik/nest-route-ls#readme",
+  "bugs": {
+    "url": "https://github.com/codernik/nest-route-ls/issues"
+  }
+}
